@@ -1,3 +1,0 @@
-../Core/Src/rtc/rtc_ds3231.c:43:19:DS3231_ReadTime	3
-../Core/Src/rtc/rtc_ds3231.c:69:19:DS3231_SetTime	6
-../Core/Src/rtc/rtc_ds3231.c:93:10:DS3231_ReadTemp	3

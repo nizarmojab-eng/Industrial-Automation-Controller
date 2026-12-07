@@ -92,3 +92,12 @@ Firmware/.metadata/.plugins/org.eclipse.ui.workbench/workingsets.xml
 Firmware/.metadata/version.ini
 Documentation/STM32 Industrial Automation Controller.docx
 Documentation/STM32 Industrial Automation Controller.pdf
+
+/Firmware/Debug/
+/Firmware/Release/
+*.aux
+*.out
+*.synctex.gz
+__Previews/
+History/
+*.PrjPcbStructure

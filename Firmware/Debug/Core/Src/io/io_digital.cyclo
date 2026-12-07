@@ -1,3 +1,0 @@
-../Core/Src/io/io_digital.c:17:6:io_digital_add_channel	2
-../Core/Src/io/io_digital.c:33:15:io_digital_read	4
-../Core/Src/io/io_digital.c:48:6:io_digital_write	4

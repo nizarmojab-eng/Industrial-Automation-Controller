@@ -1,8 +1,0 @@
-../Core/Src/io/io_virtual.c:12:6:io_virtual_add	0	static
-../Core/Src/io/io_virtual.c:44:6:io_virtual_get_count	0	static
-../Core/Src/io/io_virtual.c:62:6:io_virtual_read	0	static
-../Core/Src/io/io_virtual.c:87:6:io_virtual_write	0	static
-../Core/Src/io/io_virtual.c:111:6:io_virtual_save	416	static
-../Core/Src/io/io_virtual.c:155:6:io_virtual_load	808	static
-../Core/Src/io/io_virtual.c:215:6:io_virtual_clear	8	static
-../Core/Src/io/io_virtual.c:226:6:io_virtual_factory_reset	16	static
